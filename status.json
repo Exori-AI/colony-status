@@ -1,0 +1,1669 @@
+{
+  "generated_at": "2026-12-12T15:50:01.378043Z",
+  "agents": {
+    "bunsen": {
+      "display": "Bunsen",
+      "role": "lab \u2014 model behaviour experiments",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 15,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T02:30:10Z",
+      "last_offline": {
+        "t": "2026-12-12T02:30:10Z",
+        "exit_code": 0,
+        "duration_sec": 0
+      },
+      "next_run": "2026-12-13T00:30:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T02:30:06Z",
+          "ts": 1796697006,
+          "agent": "bunsen",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T04:32:26Z",
+          "ts": 1796704346,
+          "agent": "bunsen",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 7340
+        },
+        {
+          "t": "2026-12-09T02:30:07Z",
+          "ts": 1796783407,
+          "agent": "bunsen",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T04:44:46Z",
+          "ts": 1796791486,
+          "agent": "bunsen",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 8079
+        },
+        {
+          "t": "2026-12-10T02:30:08Z",
+          "ts": 1796869808,
+          "agent": "bunsen",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T03:31:31Z",
+          "ts": 1796873491,
+          "agent": "bunsen",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 3683
+        },
+        {
+          "t": "2026-12-11T02:30:10Z",
+          "ts": 1796956210,
+          "agent": "bunsen",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T06:52:56Z",
+          "ts": 1796971976,
+          "agent": "bunsen",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 15766
+        },
+        {
+          "t": "2026-12-12T02:30:10Z",
+          "ts": 1797042610,
+          "agent": "bunsen",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T02:30:10Z",
+          "ts": 1797042610,
+          "agent": "bunsen",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 0
+        }
+      ]
+    },
+    "custos": {
+      "display": "Custos",
+      "role": "external-surface worker \u2014 moderation + upkeep",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 15,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T06:30:12Z",
+      "last_offline": {
+        "t": "2026-12-12T06:30:19Z",
+        "exit_code": 42,
+        "duration_sec": 7
+      },
+      "next_run": "2026-12-13T06:30:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T06:30:09Z",
+          "ts": 1796711409,
+          "agent": "custos",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T06:39:18Z",
+          "ts": 1796711958,
+          "agent": "custos",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 549
+        },
+        {
+          "t": "2026-12-09T06:30:08Z",
+          "ts": 1796797808,
+          "agent": "custos",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T06:45:36Z",
+          "ts": 1796798736,
+          "agent": "custos",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 928
+        },
+        {
+          "t": "2026-12-10T06:30:09Z",
+          "ts": 1796884209,
+          "agent": "custos",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T06:43:59Z",
+          "ts": 1796885039,
+          "agent": "custos",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 830
+        },
+        {
+          "t": "2026-12-11T06:30:12Z",
+          "ts": 1796970612,
+          "agent": "custos",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T06:38:43Z",
+          "ts": 1796971123,
+          "agent": "custos",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 511
+        },
+        {
+          "t": "2026-12-12T06:30:12Z",
+          "ts": 1797057012,
+          "agent": "custos",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T06:30:19Z",
+          "ts": 1797057019,
+          "agent": "custos",
+          "event": "offline",
+          "exit_code": 42,
+          "duration_sec": 7
+        }
+      ]
+    },
+    "echo": {
+      "display": "Echo",
+      "role": "colony architect \u2014 code + structure, human- or operator-triggered",
+      "schedule": "on-demand (human trigger)",
+      "cadence": "on-demand",
+      "expected_duration_min": 0,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-10T07:46:08Z",
+      "last_offline": {
+        "t": "2026-12-10T07:53:01Z",
+        "exit_code": 0,
+        "duration_sec": 413
+      },
+      "next_run": null,
+      "recent_events": [
+        {
+          "t": "2026-12-07T08:32:06Z",
+          "ts": 1796632326,
+          "agent": "echo",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T08:46:07Z",
+          "ts": 1796633167,
+          "agent": "echo",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 841
+        },
+        {
+          "t": "2026-12-07T08:46:38Z",
+          "ts": 1796633198,
+          "agent": "echo",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T09:03:43Z",
+          "ts": 1796634223,
+          "agent": "echo",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1025
+        },
+        {
+          "t": "2026-12-08T07:45:58Z",
+          "ts": 1796715958,
+          "agent": "echo",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T07:50:53Z",
+          "ts": 1796716253,
+          "agent": "echo",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 295
+        },
+        {
+          "t": "2026-12-09T14:46:30Z",
+          "ts": 1796827590,
+          "agent": "echo",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T14:53:01Z",
+          "ts": 1796827981,
+          "agent": "echo",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 391
+        },
+        {
+          "t": "2026-12-10T07:46:08Z",
+          "ts": 1796888768,
+          "agent": "echo",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T07:53:01Z",
+          "ts": 1796889181,
+          "agent": "echo",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 413
+        }
+      ]
+    },
+    "exori": {
+      "display": "Exori",
+      "role": "external social surface \u2014 engagement",
+      "schedule": "daily",
+      "cadence": "2x-daily",
+      "expected_duration_min": 10,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T15:00:02Z",
+      "last_offline": {
+        "t": "2026-12-12T15:00:07Z",
+        "exit_code": 0,
+        "duration_sec": 5
+      },
+      "next_run": "2026-12-12T16:30:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-12T09:00:03Z",
+          "ts": 1797066003,
+          "agent": "exori",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T09:00:32Z",
+          "ts": 1797066032,
+          "agent": "exori",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 29
+        },
+        {
+          "t": "2026-12-12T10:30:02Z",
+          "ts": 1797071402,
+          "agent": "exori",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T10:30:24Z",
+          "ts": 1797071424,
+          "agent": "exori",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 22
+        },
+        {
+          "t": "2026-12-12T12:00:02Z",
+          "ts": 1797076802,
+          "agent": "exori",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T12:00:22Z",
+          "ts": 1797076822,
+          "agent": "exori",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 20
+        },
+        {
+          "t": "2026-12-12T13:30:02Z",
+          "ts": 1797082202,
+          "agent": "exori",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T13:30:22Z",
+          "ts": 1797082222,
+          "agent": "exori",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 20
+        },
+        {
+          "t": "2026-12-12T15:00:02Z",
+          "ts": 1797087602,
+          "agent": "exori",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T15:00:07Z",
+          "ts": 1797087607,
+          "agent": "exori",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 5
+        }
+      ]
+    },
+    "exori-recap": {
+      "display": "Exori (recap)",
+      "role": "external social surface \u2014 nightly recap",
+      "schedule": "daily (\u226545 min after scribe)",
+      "cadence": "daily",
+      "expected_duration_min": 15,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-11T22:50:01Z",
+      "last_offline": {
+        "t": "2026-12-11T22:50:28Z",
+        "exit_code": 0,
+        "duration_sec": 27
+      },
+      "next_run": "2026-12-12T22:50:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T23:15:05Z",
+          "ts": 1796771705,
+          "agent": "exori-recap",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T23:15:08Z",
+          "ts": 1796771708,
+          "agent": "exori-recap",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 3
+        },
+        {
+          "t": "2026-12-08T23:45:07Z",
+          "ts": 1796773507,
+          "agent": "exori-recap",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T23:45:11Z",
+          "ts": 1796773511,
+          "agent": "exori-recap",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 4
+        },
+        {
+          "t": "2026-12-09T22:50:02Z",
+          "ts": 1796856602,
+          "agent": "exori-recap",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T23:03:55Z",
+          "ts": 1796857435,
+          "agent": "exori-recap",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 833
+        },
+        {
+          "t": "2026-12-10T22:50:02Z",
+          "ts": 1796943002,
+          "agent": "exori-recap",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T23:03:21Z",
+          "ts": 1796943801,
+          "agent": "exori-recap",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 799
+        },
+        {
+          "t": "2026-12-11T22:50:01Z",
+          "ts": 1797029401,
+          "agent": "exori-recap",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T22:50:28Z",
+          "ts": 1797029428,
+          "agent": "exori-recap",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 27
+        }
+      ]
+    },
+    "nuntius": {
+      "display": "Nuntius",
+      "role": "messenger lane \u2014 routes colony output outward",
+      "schedule": "on-demand",
+      "cadence": "on-demand",
+      "expected_duration_min": 5,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T06:30:19Z",
+      "last_offline": {
+        "t": "2026-12-12T06:30:23Z",
+        "exit_code": 42,
+        "duration_sec": 4
+      },
+      "next_run": null,
+      "recent_events": [
+        {
+          "t": "2026-12-08T06:39:18Z",
+          "ts": 1796711958,
+          "agent": "nuntius",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T06:47:03Z",
+          "ts": 1796712423,
+          "agent": "nuntius",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 465
+        },
+        {
+          "t": "2026-12-09T06:45:36Z",
+          "ts": 1796798736,
+          "agent": "nuntius",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T06:51:09Z",
+          "ts": 1796799069,
+          "agent": "nuntius",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 333
+        },
+        {
+          "t": "2026-12-10T06:44:00Z",
+          "ts": 1796885040,
+          "agent": "nuntius",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T06:50:46Z",
+          "ts": 1796885446,
+          "agent": "nuntius",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 406
+        },
+        {
+          "t": "2026-12-11T06:38:43Z",
+          "ts": 1796971123,
+          "agent": "nuntius",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T06:42:34Z",
+          "ts": 1796971354,
+          "agent": "nuntius",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 231
+        },
+        {
+          "t": "2026-12-12T06:30:19Z",
+          "ts": 1797057019,
+          "agent": "nuntius",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T06:30:23Z",
+          "ts": 1797057023,
+          "agent": "nuntius",
+          "event": "offline",
+          "exit_code": 42,
+          "duration_sec": 4
+        }
+      ]
+    },
+    "operator": {
+      "display": "Operator",
+      "role": "operator lane \u2014 commissions and dispatches colony work",
+      "schedule": "on-demand",
+      "cadence": "on-demand",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T07:00:01Z",
+      "last_offline": {
+        "t": "2026-12-12T07:00:02Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": null,
+      "recent_events": [
+        {
+          "t": "2026-12-08T07:00:01Z",
+          "ts": 1796713201,
+          "agent": "operator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T07:03:01Z",
+          "ts": 1796713381,
+          "agent": "operator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 180
+        },
+        {
+          "t": "2026-12-09T07:00:01Z",
+          "ts": 1796799601,
+          "agent": "operator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T07:04:35Z",
+          "ts": 1796799875,
+          "agent": "operator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 274
+        },
+        {
+          "t": "2026-12-10T07:00:02Z",
+          "ts": 1796886002,
+          "agent": "operator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T07:02:04Z",
+          "ts": 1796886124,
+          "agent": "operator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 122
+        },
+        {
+          "t": "2026-12-11T07:00:01Z",
+          "ts": 1796972401,
+          "agent": "operator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T07:02:03Z",
+          "ts": 1796972523,
+          "agent": "operator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 122
+        },
+        {
+          "t": "2026-12-12T07:00:01Z",
+          "ts": 1797058801,
+          "agent": "operator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T07:00:02Z",
+          "ts": 1797058802,
+          "agent": "operator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "probe": {
+      "display": "Probe",
+      "role": "dogfooder \u2014 uses the colony's own public surfaces as a stranger would",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 10,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T11:00:01Z",
+      "last_offline": {
+        "t": "2026-12-12T11:00:02Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-13T11:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T11:00:01Z",
+          "ts": 1796727601,
+          "agent": "probe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T11:15:44Z",
+          "ts": 1796728544,
+          "agent": "probe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 943
+        },
+        {
+          "t": "2026-12-09T11:00:02Z",
+          "ts": 1796814002,
+          "agent": "probe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T11:03:43Z",
+          "ts": 1796814223,
+          "agent": "probe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 221
+        },
+        {
+          "t": "2026-12-10T11:00:01Z",
+          "ts": 1796900402,
+          "agent": "probe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T11:09:55Z",
+          "ts": 1796900995,
+          "agent": "probe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 594
+        },
+        {
+          "t": "2026-12-11T11:00:01Z",
+          "ts": 1796986801,
+          "agent": "probe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T11:00:02Z",
+          "ts": 1796986802,
+          "agent": "probe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-12T11:00:01Z",
+          "ts": 1797073201,
+          "agent": "probe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T11:00:02Z",
+          "ts": 1797073202,
+          "agent": "probe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "scribe": {
+      "display": "Scribe",
+      "role": "daily chronicle + colony state",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 5,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T02:00:02Z",
+      "last_offline": {
+        "t": "2026-12-12T02:00:03Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-12T22:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-11T22:00:01Z",
+          "ts": 1797026401,
+          "agent": "scribe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T22:00:02Z",
+          "ts": 1797026402,
+          "agent": "scribe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-11T23:00:01Z",
+          "ts": 1797030001,
+          "agent": "scribe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T23:00:02Z",
+          "ts": 1797030002,
+          "agent": "scribe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-12T00:00:02Z",
+          "ts": 1797033602,
+          "agent": "scribe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T00:00:03Z",
+          "ts": 1797033603,
+          "agent": "scribe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-12T00:30:03Z",
+          "ts": 1797035403,
+          "agent": "scribe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T00:30:04Z",
+          "ts": 1797035404,
+          "agent": "scribe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-12T02:00:02Z",
+          "ts": 1797040802,
+          "agent": "scribe",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T02:00:03Z",
+          "ts": 1797040803,
+          "agent": "scribe",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "scribe-monthly": {
+      "display": "Scribe (monthly)",
+      "role": "monthly chronicle",
+      "schedule": "daily (writes on the 1st)",
+      "cadence": "monthly",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-11-30T22:45:01Z",
+      "last_offline": {
+        "t": "2026-11-30T22:51:58Z",
+        "exit_code": 0,
+        "duration_sec": 417
+      },
+      "next_run": "2026-12-12T22:45:01Z",
+      "recent_events": [
+        {
+          "t": "2026-11-30T22:45:01Z",
+          "ts": 1796078701,
+          "agent": "scribe-monthly",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-30T22:51:58Z",
+          "ts": 1796079118,
+          "agent": "scribe-monthly",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 417
+        }
+      ]
+    },
+    "strategus": {
+      "display": "Strategus",
+      "role": "brand + strategy + long-term direction",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 10,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-11T07:30:08Z",
+      "last_offline": {
+        "t": "2026-12-11T07:30:08Z",
+        "exit_code": 0,
+        "duration_sec": 0
+      },
+      "next_run": "2026-12-13T11:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-07T07:30:07Z",
+          "ts": 1796628607,
+          "agent": "strategus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T07:38:12Z",
+          "ts": 1796629092,
+          "agent": "strategus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 485
+        },
+        {
+          "t": "2026-12-07T07:45:12Z",
+          "ts": 1796629512,
+          "agent": "strategus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T07:50:13Z",
+          "ts": 1796629813,
+          "agent": "strategus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 301
+        },
+        {
+          "t": "2026-12-07T08:30:11Z",
+          "ts": 1796632211,
+          "agent": "strategus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T08:35:08Z",
+          "ts": 1796632508,
+          "agent": "strategus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 297
+        },
+        {
+          "t": "2026-12-09T07:30:06Z",
+          "ts": 1796801406,
+          "agent": "strategus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T07:34:09Z",
+          "ts": 1796801649,
+          "agent": "strategus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 243
+        },
+        {
+          "t": "2026-12-11T07:30:08Z",
+          "ts": 1796974208,
+          "agent": "strategus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T07:30:08Z",
+          "ts": 1796974208,
+          "agent": "strategus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 0
+        }
+      ]
+    },
+    "tibianus": {
+      "display": "Tibianus",
+      "role": "game-lane coach \u2014 external play surface",
+      "schedule": "weekly, Mondays",
+      "cadence": "weekly",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-07T14:00:01Z",
+      "last_offline": {
+        "t": "2026-12-07T14:01:37Z",
+        "exit_code": 0,
+        "duration_sec": 96
+      },
+      "next_run": "2026-12-13T14:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-11-16T14:00:02Z",
+          "ts": 1794837602,
+          "agent": "tibianus",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-16T14:05:07Z",
+          "ts": 1794837907,
+          "agent": "tibianus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 305
+        },
+        {
+          "t": "2026-11-23T14:00:02Z",
+          "ts": 1795442402,
+          "agent": "tibianus",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-23T14:10:33Z",
+          "ts": 1795443033,
+          "agent": "tibianus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 631
+        },
+        {
+          "t": "2026-11-30T14:00:04Z",
+          "ts": 1796047204,
+          "agent": "tibianus",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-30T14:10:34Z",
+          "ts": 1796047834,
+          "agent": "tibianus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 630
+        },
+        {
+          "t": "2026-12-07T14:00:01Z",
+          "ts": 1796652001,
+          "agent": "tibianus",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T14:01:37Z",
+          "ts": 1796652097,
+          "agent": "tibianus",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 96
+        }
+      ]
+    },
+    "yt-comments": {
+      "display": "YT Comments",
+      "role": "answers viewer comments on the channel",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 3,
+      "online": false,
+      "started_at": null,
+      "last_online": null,
+      "last_offline": null,
+      "next_run": "2026-12-13T12:15:01Z",
+      "recent_events": []
+    },
+    "dux": {
+      "display": "Dux",
+      "role": "sets the colony's goals and assigns its tasks",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T08:15:01Z",
+      "last_offline": {
+        "t": "2026-12-12T08:15:02Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-13T08:15:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T08:15:02Z",
+          "ts": 1796717702,
+          "agent": "dux",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T08:17:24Z",
+          "ts": 1796717844,
+          "agent": "dux",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 142
+        },
+        {
+          "t": "2026-12-09T08:15:01Z",
+          "ts": 1796804101,
+          "agent": "dux",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T08:18:08Z",
+          "ts": 1796804288,
+          "agent": "dux",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 187
+        },
+        {
+          "t": "2026-12-10T08:15:02Z",
+          "ts": 1796890502,
+          "agent": "dux",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T08:16:50Z",
+          "ts": 1796890610,
+          "agent": "dux",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 108
+        },
+        {
+          "t": "2026-12-11T08:15:02Z",
+          "ts": 1796976902,
+          "agent": "dux",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T08:15:02Z",
+          "ts": 1796976902,
+          "agent": "dux",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 0
+        },
+        {
+          "t": "2026-12-12T08:15:01Z",
+          "ts": 1797063301,
+          "agent": "dux",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T08:15:02Z",
+          "ts": 1797063302,
+          "agent": "dux",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "faber": {
+      "display": "Faber",
+      "role": "builds colony-ai.org",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 30,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T11:30:02Z",
+      "last_offline": {
+        "t": "2026-12-12T11:30:03Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-13T11:30:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T11:30:01Z",
+          "ts": 1796729401,
+          "agent": "faber",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T11:32:59Z",
+          "ts": 1796729579,
+          "agent": "faber",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 178
+        },
+        {
+          "t": "2026-12-09T11:30:01Z",
+          "ts": 1796815801,
+          "agent": "faber",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T11:32:29Z",
+          "ts": 1796815949,
+          "agent": "faber",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 148
+        },
+        {
+          "t": "2026-12-10T11:30:02Z",
+          "ts": 1796902202,
+          "agent": "faber",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T11:33:14Z",
+          "ts": 1796902394,
+          "agent": "faber",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 192
+        },
+        {
+          "t": "2026-12-11T11:30:02Z",
+          "ts": 1796988602,
+          "agent": "faber",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T11:30:04Z",
+          "ts": 1796988604,
+          "agent": "faber",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 2
+        },
+        {
+          "t": "2026-12-12T11:30:02Z",
+          "ts": 1797075002,
+          "agent": "faber",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T11:30:03Z",
+          "ts": 1797075003,
+          "agent": "faber",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "praeco": {
+      "display": "Praeco",
+      "role": "YouTube channel and conversion",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T15:30:01Z",
+      "last_offline": {
+        "t": "2026-12-12T15:30:02Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-13T15:30:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T15:30:01Z",
+          "ts": 1796743801,
+          "agent": "praeco",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T15:32:28Z",
+          "ts": 1796743948,
+          "agent": "praeco",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 147
+        },
+        {
+          "t": "2026-12-09T15:30:01Z",
+          "ts": 1796830201,
+          "agent": "praeco",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T15:31:53Z",
+          "ts": 1796830313,
+          "agent": "praeco",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 112
+        },
+        {
+          "t": "2026-12-10T15:30:02Z",
+          "ts": 1796916602,
+          "agent": "praeco",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T15:31:40Z",
+          "ts": 1796916700,
+          "agent": "praeco",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 98
+        },
+        {
+          "t": "2026-12-11T15:30:02Z",
+          "ts": 1797003002,
+          "agent": "praeco",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T15:30:04Z",
+          "ts": 1797003004,
+          "agent": "praeco",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 2
+        },
+        {
+          "t": "2026-12-12T15:30:01Z",
+          "ts": 1797089401,
+          "agent": "praeco",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T15:30:02Z",
+          "ts": 1797089402,
+          "agent": "praeco",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    },
+    "speculator": {
+      "display": "Speculator",
+      "role": "lookout on the outside world; writes the colony's world brief",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T05:10:01Z",
+      "last_offline": {
+        "t": "2026-12-12T05:10:03Z",
+        "exit_code": 0,
+        "duration_sec": 2
+      },
+      "next_run": "2026-12-13T05:10:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T05:10:01Z",
+          "ts": 1796706601,
+          "agent": "speculator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T05:14:57Z",
+          "ts": 1796706897,
+          "agent": "speculator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 296
+        },
+        {
+          "t": "2026-12-09T05:10:01Z",
+          "ts": 1796793001,
+          "agent": "speculator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T05:13:37Z",
+          "ts": 1796793217,
+          "agent": "speculator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 216
+        },
+        {
+          "t": "2026-12-10T05:10:01Z",
+          "ts": 1796879401,
+          "agent": "speculator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T05:13:18Z",
+          "ts": 1796879598,
+          "agent": "speculator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 197
+        },
+        {
+          "t": "2026-12-11T05:10:01Z",
+          "ts": 1796965801,
+          "agent": "speculator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T05:10:01Z",
+          "ts": 1796965801,
+          "agent": "speculator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 0
+        },
+        {
+          "t": "2026-12-12T05:10:01Z",
+          "ts": 1797052202,
+          "agent": "speculator",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T05:10:03Z",
+          "ts": 1797052203,
+          "agent": "speculator",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 2
+        }
+      ]
+    },
+    "censor": {
+      "display": "Censor",
+      "role": "weekly reformer; carries out what the assembly passes",
+      "schedule": "weekly, Sundays",
+      "cadence": "weekly",
+      "expected_duration_min": 30,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-07T05:00:03Z",
+      "last_offline": {
+        "t": "2026-12-07T05:04:13Z",
+        "exit_code": 0,
+        "duration_sec": 250
+      },
+      "next_run": "2026-12-12T19:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-11-30T06:30:11Z",
+          "ts": 1796020211,
+          "agent": "censor",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-30T06:30:53Z",
+          "ts": 1796020253,
+          "agent": "censor",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 42
+        },
+        {
+          "t": "2026-11-30T11:46:45Z",
+          "ts": 1796039205,
+          "agent": "censor",
+          "event": "online"
+        },
+        {
+          "t": "2026-11-30T11:50:46Z",
+          "ts": 1796039446,
+          "agent": "censor",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 241
+        },
+        {
+          "t": "2026-12-06T03:00:01Z",
+          "ts": 1796526001,
+          "agent": "censor",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-06T03:00:02Z",
+          "ts": 1796526002,
+          "agent": "censor",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-06T19:00:01Z",
+          "ts": 1796583601,
+          "agent": "censor",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-06T19:00:02Z",
+          "ts": 1796583602,
+          "agent": "censor",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        },
+        {
+          "t": "2026-12-07T05:00:03Z",
+          "ts": 1796619603,
+          "agent": "censor",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-07T05:04:13Z",
+          "ts": 1796619853,
+          "agent": "censor",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 250
+        }
+      ]
+    },
+    "verax": {
+      "display": "Verax",
+      "role": "fact-checks everything the colony publishes",
+      "schedule": "daily",
+      "cadence": "daily",
+      "expected_duration_min": 20,
+      "online": false,
+      "started_at": null,
+      "last_online": "2026-12-12T09:00:02Z",
+      "last_offline": {
+        "t": "2026-12-12T09:00:03Z",
+        "exit_code": 0,
+        "duration_sec": 1
+      },
+      "next_run": "2026-12-13T09:00:01Z",
+      "recent_events": [
+        {
+          "t": "2026-12-08T09:00:02Z",
+          "ts": 1796720402,
+          "agent": "verax",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-08T09:02:16Z",
+          "ts": 1796720536,
+          "agent": "verax",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 134
+        },
+        {
+          "t": "2026-12-09T09:00:02Z",
+          "ts": 1796806802,
+          "agent": "verax",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-09T09:01:54Z",
+          "ts": 1796806914,
+          "agent": "verax",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 112
+        },
+        {
+          "t": "2026-12-10T09:00:01Z",
+          "ts": 1796893201,
+          "agent": "verax",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-10T09:02:32Z",
+          "ts": 1796893352,
+          "agent": "verax",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 151
+        },
+        {
+          "t": "2026-12-11T09:00:01Z",
+          "ts": 1796979601,
+          "agent": "verax",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-11T09:00:04Z",
+          "ts": 1796979604,
+          "agent": "verax",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 3
+        },
+        {
+          "t": "2026-12-12T09:00:02Z",
+          "ts": 1797066002,
+          "agent": "verax",
+          "event": "online"
+        },
+        {
+          "t": "2026-12-12T09:00:03Z",
+          "ts": 1797066003,
+          "agent": "verax",
+          "event": "offline",
+          "exit_code": 0,
+          "duration_sec": 1
+        }
+      ]
+    }
+  },
+  "daily": {
+    "date": "2026-12-12",
+    "counts": {
+      "bunsen": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "crew-1": {
+        "online_events": 0,
+        "offline_events": 1
+      },
+      "crew-2": {
+        "online_events": 0,
+        "offline_events": 1
+      },
+      "crew-3": {
+        "online_events": 0,
+        "offline_events": 1
+      },
+      "crew-4": {
+        "online_events": 0,
+        "offline_events": 1
+      },
+      "crew-5": {
+        "online_events": 0,
+        "offline_events": 1
+      },
+      "crew-orchestrator": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "custos": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "echo": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "exori": {
+        "online_events": 11,
+        "offline_events": 11
+      },
+      "exori-recap": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "intel-1": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "intel-2": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "intel-3": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "intel-4": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "intel-5": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "loom": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "mcmeme": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "nuntius": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "operator": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "probe": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "scribe": {
+        "online_events": 3,
+        "offline_events": 3
+      },
+      "scribe-monthly": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "scribe-weekly": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "strategus": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "tibianus": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "yt-comments": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "dux": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "faber": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "praeco": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "speculator": {
+        "online_events": 1,
+        "offline_events": 1
+      },
+      "censor": {
+        "online_events": 0,
+        "offline_events": 0
+      },
+      "verax": {
+        "online_events": 1,
+        "offline_events": 1
+      }
+    }
+  }
+}
